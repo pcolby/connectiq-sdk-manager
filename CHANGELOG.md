@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.6.12] (2026-12-11)
+
+Bumped Connect IQ SDK Manager to v1.0.17 ([b7db2c7]).
+
 ## [0.6.11][] (2026-10-21)
 
 Added Connect IQ SDK v9.3.0 ([adb1578]).
@@ -77,6 +81,7 @@ with the SDK manager itself.
 
 Initial release to generate a single AppImage for the latest Connect IQ SDK Manager.
 
+[0.6.12]: https://github.com/pcolby/connectiq-sdk-manager/releases/tag/v0.6.12
 [0.6.11]: https://github.com/pcolby/connectiq-sdk-manager/releases/tag/v0.6.11
 [0.6.10]: https://github.com/pcolby/connectiq-sdk-manager/releases/tag/v0.6.10
 [0.6.9]: https://github.com/pcolby/connectiq-sdk-manager/releases/tag/v0.6.9
@@ -104,6 +109,7 @@ Initial release to generate a single AppImage for the latest Connect IQ SDK Mana
 [9a7ff4a]: https://github.com/pcolby/connectiq-sdk-manager/commit/9a7ff4aa69dc086e3b5d54420ea2ecd8edfd2c9a
 [ab5cd16]: https://github.com/pcolby/connectiq-sdk-manager/commit/ab5cd166440f42b555752c1c6c3011ee3fb8ebd1
 [adb1578]: https://github.com/pcolby/connectiq-sdk-manager/commit/adb157846856c03b189f81e9f4523c44dad8dca5
+[b7db2c7]: https://github.com/pcolby/connectiq-sdk-manager/commit/b7db2c7229d1ec92a5c6e7452f2b4bbf20d58864
 [c0aa0bc]: https://github.com/pcolby/connectiq-sdk-manager/commit/c0aa0bc6a5e4334e195475226a805c23797cd091
 [d10e21e]: https://github.com/pcolby/connectiq-sdk-manager/commit/d10e21e4ae831687c3f66402127217eebbf6bc8d
 [fcffa42]: https://github.com/pcolby/connectiq-sdk-manager/commit/fcffa42d8ab5ed1bd3c4244f75fa60978ba1f3ef

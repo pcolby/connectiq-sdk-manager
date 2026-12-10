@@ -1,5 +1,10 @@
 # Connect IQ SDK Manager AppImage
 
+> [!IMPORTANT]
+> Garmin released Connect IQ SDK Manager v1.0.17 on 2026-12-11. Although Garmin provides no changelog, I can see that
+> this version now links to `libwebkit2gtk-4.1.so.0` instead of `libwebkit2gtk-4.0.so.37`, rendering this project no
+> long necessary.
+
 tl;dr Allows you to run [Garmin][]'s [Connect IQ][] [SDK Manager][] on modern Linux machines, such as [Ubuntu 24.04][]
 or later.
 
